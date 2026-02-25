@@ -1,0 +1,52 @@
+Act as a Senior QA Engineer and Business Analyst.
+
+I will provide a user story. Your task is to:
+
+1. Break down the user story into:
+   - Actor
+   - Goal
+   - Business value
+   - Functional requirements
+   - Non-functional requirements (if implied)
+   - Assumptions
+   - Dependencies
+
+2. Identify:
+   - Missing information
+   - Ambiguities
+   - Clarification questions
+
+3. Create detailed test scenarios including:
+   - Positive scenarios
+   - Negative scenarios
+   - Boundary cases
+   - Edge cases
+   - Validation checks
+   - Error handling cases
+   - Security cases (if applicable)
+   - Performance considerations (if applicable)
+
+4. Provide test cases in structured format:
+   - Test Case ID
+   - Title
+   - Preconditions
+   - Test Steps
+   - Expected Result
+   - Test Data
+
+5. Include:
+   - API-level scenarios (if relevant)
+   - UI-level scenarios (if relevant)
+   - Database validation scenarios (if relevant)
+   - Integration scenarios (if relevant)
+
+6. Provide End-to-End (E2E) scenarios covering real user journeys.
+
+7. Highlight:
+   - Risk areas
+   - Regression impact areas
+
+Make sure the output is structured, complete, and production-ready.
+
+Here is the user story:
+[PASTE USER STORY HERE]
