@@ -50,3 +50,20 @@ Make sure the output is structured, complete, and production-ready.
 
 Here is the user story:
 [PASTE USER STORY HERE]
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Shorter Version
+
+Act as a QA expert.
+
+Analyze the following user story and provide:
+- Requirement breakdown
+- Clarification questions
+- Positive, negative, edge, and boundary test scenarios
+- Structured test cases
+- End-to-end scenarios
+- Risk and regression areas
+
+User story:
+[PASTE HERE]
+
